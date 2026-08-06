@@ -14,6 +14,7 @@ import myPortfolio from "../../assets/portfolio.png";
 import DOM from "../../assets/DOM.png";
 import CRUD from "../../assets/CRUD.png";
 import POSIMG from "../../assets/system resturant.png";
+import hotelImg from "../../assets/hotelApp.png";
 
 const projects = [
   {
@@ -25,10 +26,19 @@ const projects = [
   },
 
   {
+    title: "Hotel Booking Application",
+    image: hotelImg,
+    desc: "MERN-based hotel booking system with JWT authentication, Stripe payments, Cloudinary uploads, room management, booking validation, reviews, and admin dashboard.",
+    tech: ["React", "Node.js", "Express", "MongoDB", "Stripe","Tailwind","Authentication","Cloudinary","Admin Dashboard"],
+    github: "https://github.com/BeshoyAgaiby/Hotel-Application.git",
+  },
+
+
+  {
     title: "Full Stack E-Commerce",
     image: ecommerceImg,
     desc: "Complete MERN eCommerce platform with authentication, cart, orders and payments.",
-    tech: ["React", "Node.js", "Express", "MongoDB"],
+    tech: ["React", "Node.js", "Express", "MongoDB", "Stripe", "JWT", "Cloudinary"],
     github: "https://github.com/BeshoyAgaiby/Full-stack-e-commerce.git",
   },
 
