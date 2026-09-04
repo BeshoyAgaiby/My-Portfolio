@@ -15,6 +15,8 @@ import DOM from "../../assets/DOM.png";
 import CRUD from "../../assets/CRUD.png";
 import POSIMG from "../../assets/system resturant.png";
 import hotelImg from "../../assets/hotelApp.png";
+import messengerImg from "../../assets/messenger.jpg";
+import ecommerceApp from "../../assets/e-commerceApp.png"
 
 const projects = [
   {
@@ -33,7 +35,6 @@ const projects = [
     github: "https://github.com/BeshoyAgaiby/Hotel-Application.git",
   },
 
-
   {
     title: "Full Stack E-Commerce",
     image: ecommerceImg,
@@ -41,7 +42,15 @@ const projects = [
     tech: ["React", "Node.js", "Express", "MongoDB", "Stripe", "JWT", "Cloudinary"],
     github: "https://github.com/BeshoyAgaiby/Full-stack-e-commerce.git",
   },
+ {
+    title: "React E-Commerce App",
+    image: ecommerceApp,
+    desc: "Modern e-commerce website for browsing, shopping, and managing orders easy",
+    tech: ["React", "tailwind", "firebase", "AI Agent", "Stripe", "vite", "DummyJSON", "react-router", "axios","Lucide React"],
+    github: "https://github.com/BeshoyAgaiby/e-commerce-Application-with-react-and-APIs.git",
+  }
 
+  ,
   {
     title: "E-Commerce Frontend",
     image: simpleEcommerce,
@@ -49,7 +58,14 @@ const projects = [
     tech: ["HTML", "CSS", "JavaScript", "Bootstrap"],
     github: "https://github.com/BeshoyAgaiby/simpleE-commerceApp.git",
   },
-
+  {
+    title: "Messenger REST API",
+    image: messengerImg,
+    desc: "Backend for a messaging application with user authentication, message handling, and JWT security.",
+    tech: ["Node.js", "Express", "MongoDB", "JWT","socket.io","postman"],
+    github: "https://github.com/BeshoyAgaiby/messengerApp.git",
+  }
+  ,
   {
     title: "E-Commerce REST API",
     image: ApiImage,
