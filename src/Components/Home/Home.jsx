@@ -1,14 +1,13 @@
 import React from "react";
 import "./Home.css";
 import myImg from "../../assets/me.jpeg";
-
+import myCV from "../../assets/Beshoy Agaiby Gamal.pdf"
 export default function Home() {
   return (
     <>
       <section id="home" className="home text-light d-flex align-items-center min-vh-100">
         <div className="container">
           <div className="row align-items-center gy-5">
-            {/* ================= LEFT ================= */}
 
             <div className="col-lg-6">
               <h4 className="text-secondary fw-semibold mb-3">
@@ -38,13 +37,13 @@ export default function Home() {
                 frontend and backend development, constantly improving through
                 hands-on projects using React, Node.js, MongoDB, and Express.
               </p>
-
-              <button className="btn btn-info px-5 py-3 rounded-pill fw-bold fs-5 mt-3 shadow-lg">
+              <button 
+               onClick={() => window.open(myCV, "_blank")}
+                className="btn btn-info px-5 py-3 rounded-pill fw-bold fs-5 mt-3 shadow-lg">
                 Download CV
               </button>
             </div>
 
-            {/* ================= RIGHT ================= */}
 
             <div className="col-lg-6 d-flex justify-content-center">
               <div className="image-border">
