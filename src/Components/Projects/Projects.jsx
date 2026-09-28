@@ -17,6 +17,8 @@ import POSIMG from "../../assets/system resturant.png";
 import hotelImg from "../../assets/hotelApp.png";
 import messengerImg from "../../assets/messenger.jpg";
 import ecommerceApp from "../../assets/e-commerceApp.png"
+import eduImg from "../../assets/education-platform.png"
+
 
 const projects = [
   {
@@ -33,6 +35,12 @@ const projects = [
     desc: "MERN-based hotel booking system with JWT authentication, Stripe payments, Cloudinary uploads, room management, booking validation, reviews, and admin dashboard.",
     tech: ["React", "Node.js", "Express", "MongoDB", "Stripe","Tailwind","Authentication","Cloudinary","Admin Dashboard"],
     github: "https://github.com/BeshoyAgaiby/Hotel-Application.git",
+  },
+  {
+    title: "Education Platform Application",
+    image: eduImg,
+    desc: "MERN-based educational platform with student and admin management, lecture management, attendance tracking, exam management, JWT authentication, role-based authorization, and Cloudinary file uploads.",    tech: ["React", "Node.js", "Express", "MongoDB","Tailwind","Authentication","Cloudinary","Admin Dashboard","vercel server"],
+    github: "https://github.com/BeshoyAgaiby/education-platform-MERN.git",
   },
 
   {
@@ -153,8 +161,6 @@ export default function Projects() {
   return (
     <section id="projects" className="py-5 mt-5">
       <div className="container">
-        {/* Header */}
-
         <div className="project-content text-center mb-5">
           <h2 className="fw-bold">Projects</h2>
 
@@ -173,7 +179,6 @@ export default function Projects() {
           </p>
         </div>
 
-        {/* Cards */}
 
         <div className="row g-4">
           {projects.map((project, index) => (
