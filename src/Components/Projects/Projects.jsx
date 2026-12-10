@@ -18,9 +18,18 @@ import hotelImg from "../../assets/hotelApp.png";
 import messengerImg from "../../assets/messenger.jpg";
 import ecommerceApp from "../../assets/e-commerceApp.png"
 import eduImg from "../../assets/education-platform.png"
+import clinic from "../../assets/Clinic.png"
 
 
 const projects = [
+  {
+    title: "Clinic-Mangement-System",
+    image: clinic,
+    desc: "Clinic management system with patient records, appointments, and billing.",
+    tech: ["React", "Node.js", "Express", "MongoDB","Tailwind","Authentication","Cloudinary","Admin Dashboard","clean Architecture"],
+    github: "https://github.com/BeshoyAgaiby/Clinic-Management-System.git",
+  },
+
   {
     title: "Restaurant POS System",
     image: POSIMG,

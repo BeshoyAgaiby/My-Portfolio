@@ -1,7 +1,7 @@
 import React from "react";
 import "./Home.css";
 import myImg from "../../assets/me.jpeg";
-import myCV from "../../assets/Beshoy Agaiby Gamal.pdf"
+import myCV from "../../assets/Beshoy_Agaiby_CV-2c6b376f.pdf"
 export default function Home() {
   return (
     <>
@@ -37,11 +37,12 @@ export default function Home() {
                 frontend and backend development, constantly improving through
                 hands-on projects using React, Node.js, MongoDB, and Express.
               </p>
-              <button 
-               onClick={() => window.open(myCV, "_blank")}
+              <a 
+               href={myCV}
+               download="Beshoy-Agaiby-CV.pdf"
                 className="btn btn-info px-5 py-3 rounded-pill fw-bold fs-5 mt-3 shadow-lg">
                 Download CV
-              </button>
+              </a>
             </div>
 
 
